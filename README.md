@@ -1,4 +1,4 @@
-Retail Bank Transactions — Data Auditing & Cleaning Pipeline
+Retail Bank Transactions - Data Auditing & Cleaning Pipeline
 
 An end-to-end data quality auditing, missing-value diagnosis, and cross-column validation pipeline built in Python (Pandas) on a 1,512-row retail banking dataset covering 450 customers across six branches, ATMs, mobile banking, internet banking, and POS terminals (January 1 – June 30, 2026).
 
